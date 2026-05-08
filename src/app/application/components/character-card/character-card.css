@@ -1,0 +1,66 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  background: #fff;
+  width: 200px;
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.card__name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card__status {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+
+.card__status[data-status="Alive"] {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.card__status[data-status="Dead"] {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.card__status[data-status="unknown"] {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.card__meta {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.card__origin {
+  font-size: 0.75rem;
+  color: #374151;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,54 @@
+.episode-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  background: #fff;
+}
+
+.episode-card__code {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #1a1a2e;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.episode-card__separator {
+  color: #4a5568;
+}
+
+.episode-card__ep {
+  color: #a0aec0;
+}
+
+.episode-card__body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.episode-card__name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+  color: #1a202c;
+}
+
+.episode-card__date {
+  font-size: 0.75rem;
+  color: #718096;
+  margin: 0;
+}
+
+.episode-card__characters {
+  font-size: 0.75rem;
+  color: #a0aec0;
+  margin: 0;
+}

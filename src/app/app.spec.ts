@@ -1,23 +1,24 @@
-import { TestBed } from '@angular/core/testing';
+import { ActivatedRoute, provideRouter, RouterOutlet } from '@angular/router';
+import { render } from '@testing-library/angular';
+import { screen } from '@testing-library/dom';
 import { App } from './app';
+import { AppHeader } from './application/components/app-header/app-header';
+import { routes } from './app.routes';
 
 describe('App', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [App],
-    }).compileComponents();
+  test('should create the app', async () => {
+    await render(App, {
+      imports: [RouterOutlet, AppHeader],
+      providers: [provideRouter(routes)],
+    });
+    expect(screen.getByRole('main')).toBeVisible();
   });
 
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(App);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
-
-  it('should render title', async () => {
-    const fixture = TestBed.createComponent(App);
-    await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, rick-and-morty2-e2e');
+  test('should render header', async () => {
+    await render(App, {
+      imports: [RouterOutlet ,AppHeader],
+      providers: [provideRouter(routes)],
+    });
+    expect(screen.getByRole('navigation')).toBeVisible();
   });
 });
