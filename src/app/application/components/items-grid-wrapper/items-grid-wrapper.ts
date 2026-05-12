@@ -24,7 +24,7 @@ export interface GridItemContext<T> {
     <section class="grid">
       @if (isLoading()) {
         @for (skeleton of skeletons(); track skeleton) {
-          <div class="skeleton">
+          <div class="skeleton" aria-label="skeleton">
             <div class="skeleton__image"></div>
             <div class="skeleton__body">
               <div class="skeleton__line skeleton__line--title"></div>
@@ -40,6 +40,8 @@ export interface GridItemContext<T> {
             [ngTemplateOutlet]="itemTemplate!"
             [ngTemplateOutletContext]="{ $implicit: item }"
           />
+        } @empty {
+          <p class="empty-state">No items found.</p>
         }
       }
     </section>

@@ -13,8 +13,8 @@ import { Episode } from '../../../domain/episode/episode.model';
       </div>
       <div class="episode-card__body">
         <h2 class="episode-card__name">{{ episode().name }}</h2>
-        <p class="episode-card__date">{{ episode().airDate }}</p>
-        <p class="episode-card__characters">{{ episode().characters.length }} characters</p>
+        <p class="episode-card__date" aria-label="{{ episode().airDate }}">{{ episode().airDate }}</p>
+        <p class="episode-card__characters" aria-label="{{ episode().characters.length }} characters">{{ episode().characters.length }} characters</p>
       </div>
     </article>
   `,

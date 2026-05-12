@@ -60,3 +60,10 @@
   background-size: 800px 100%;
   animation: shimmer 1.4s infinite linear;
 }
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.125rem;
+  padding: 2rem;
+}

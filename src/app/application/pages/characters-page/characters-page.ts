@@ -31,7 +31,9 @@ export default class CharactersPage implements OnInit {
   ngOnInit(): void {
     this.isLoading.set(true);
     this._characterRepository.getAll(1)
-      .then(response => this.characters.set(response.results))
+      .then(response => {
+         this.characters.set(response.results);
+      })
       .catch(error => {
         console.error('Error fetching characters:', error);
         this.characters.set([]);

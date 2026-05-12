@@ -31,7 +31,9 @@ export default class EpisodesPage {
   ngOnInit(): void {
     this.isLoading.set(true);
     this._episodeRepository.getAll(1)
-      .then(response => this.episodes.set(response.results))
+      .then(response => {
+        this.episodes.set(response.results);
+      })
       .catch(error => {
         console.error('Error fetching episodes:', error);
         this.episodes.set([]);
